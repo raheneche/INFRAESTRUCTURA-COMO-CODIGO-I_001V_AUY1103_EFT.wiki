@@ -4,7 +4,6 @@
 | Campo | Detalle de Ejecución |
 |---|---|
 | **Estudiante** | Rafael Heneche (`ra.heneche@duocuc.cl`) |
-| **Modalidad** | Ejecución práctica individual (Semana 18) |
 | **Asignatura / Ponderación** | AUY1103 — Infraestructura como Código I (40%) |
 | **Docente** | Juan Carlos Aguirre |
 | **Fecha de Ejecución** | 15 de diciembre de 2026 |
